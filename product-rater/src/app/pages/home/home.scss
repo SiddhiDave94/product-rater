@@ -1,0 +1,55 @@
+.homeLayout {
+  display: flex;
+  flex-direction: column;
+  gap: 18px; /* single source of spacing */
+  width: 100%;
+}
+
+/* Remove extra default margins that cause uneven spacing */
+.homeLayout h2,
+.homeLayout p {
+  margin: 0;
+}
+
+/* Intro paragraph spacing */
+.homeIntro {
+  color: rgba(0,0,0,0.72);
+  line-height: 1.5;
+  font-size: 14px;
+}
+
+/* Info section spacing */
+.infoSection {
+  display: flex;
+  flex-direction: column;
+  gap: 18px; /* same as page rhythm */
+}
+
+.infoItem {
+  padding-left: 14px;
+  border-left: 3px solid rgba(0,0,0,0.08);
+}
+
+.infoHeading {
+  font-weight: 900;
+  font-size: 15px;
+  color: #111;
+  margin: 0;
+}
+
+.infoParagraph {
+  margin: 6px 0 0; /* controlled, consistent */
+  font-size: 14px;
+  color: rgba(0,0,0,0.72);
+  line-height: 1.5;
+}
+
+/* Buttons spacing */
+.actionsHome {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  margin: 0; /* important: no extra spacing */
+  padding-top: 2px; 
+}

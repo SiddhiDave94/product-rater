@@ -1,0 +1,122 @@
+/* Card container can stay local OR you can switch to .ui-card in template */
+.card {
+  background: #fff;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 18px 46px rgba(0,0,0,0.16);
+}
+
+.swipe {
+  touch-action: pan-y;
+  outline: none;
+}
+
+.swipe:focus-visible {
+  outline: 3px solid #1a73e8;
+  outline-offset: 4px;
+  border-radius: 22px;
+}
+
+.media {
+  position: relative;
+  background: #f4f4f4;
+  will-change: transform;
+}
+
+.media img {
+  width: 100%;
+  height: 290px;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+}
+
+.badge {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.72);
+  color: #fff;
+  font-weight: 800;
+  font-size: 12px;
+  letter-spacing: 0.6px;
+}
+
+.content {
+  padding: 16px 16px 0;
+}
+
+.titleRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.title {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 900;
+  color: #111;
+  line-height: 1.2;
+  flex: 1;
+}
+
+.price {
+  font-weight: 900;
+  color: #111;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  background: #fff;
+  white-space: nowrap;
+}
+
+.desc {
+  margin: 0;
+  width: 100%;
+  max-width: none;         /* important */
+  font-size: 14px;         /* consistent */
+  color: var(--muted);
+  line-height: 1.55;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  padding: 14px 16px 16px;
+}
+
+.done {
+  text-align: center;
+  padding-top: 24px;
+  padding-bottom: 22px;
+}
+
+.doneTitle {
+  margin: 0 0 8px;
+  font-size: 18px;
+  font-weight: 900;
+  color: #111;
+}
+
+.doneText {
+  margin: 0 0 14px;
+  color: rgba(0, 0, 0, 0.72);
+  line-height: 1.4;
+}
+
+.empty {
+  text-align: center;
+  //padding: 60px 20px;
+}
+
+.preload {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}

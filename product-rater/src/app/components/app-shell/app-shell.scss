@@ -1,0 +1,111 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding: 12px 16px;
+  background: #111;
+  color: #fff;
+}
+
+.brandLink {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  text-align: left;
+  color: inherit;
+  cursor: pointer;
+
+  display: flex;
+  flex-direction: column;
+}
+
+.brand {
+  font-size: 16px;
+  font-weight: 900;
+  letter-spacing: 0.3px;
+}
+
+.tagline {
+  font-size: 11px;
+  font-weight: 400;
+  color: rgba(255,255,255,0.6);
+  margin-top: 2px;
+}
+
+/* Hamburger button */
+.menuBtn {
+  width: 42px;
+  height: 36px;
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,0.18);
+  background: transparent;
+  cursor: pointer;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  flex-direction: column;
+}
+
+.menuBtn:hover {
+  background: rgba(255,255,255,0.08);
+}
+
+.menuBtn:focus-visible {
+  outline: 3px solid #1a73e8;
+  outline-offset: 2px;
+}
+
+/* the 3 vertical bars */
+.bar {
+  width: 18px;
+  height: 2px;
+  background: rgba(255,255,255,0.9);
+  border-radius: 999px;
+}
+
+/* Vertical dropdown menu */
+.menu {
+  position: sticky;
+  top: 56px; /* approx header height */
+  z-index: 49;
+
+  display: flex;
+  flex-direction: column;
+  background: #111;
+  border-top: 1px solid rgba(255,255,255,0.10);
+  padding: 6px 0;
+}
+
+.menuItem {
+  padding: 12px 16px;
+  color: rgba(255,255,255,0.85);
+  text-decoration: none;
+  font-weight: 800;
+  font-size: 13px;
+}
+
+.menuItem:hover {
+  background: rgba(255,255,255,0.08);
+  color: #fff;
+}
+
+.menuItem:focus-visible {
+  outline: 3px solid #1a73e8;
+  outline-offset: -2px;
+}
+
+/* main layout */
+.shell {
+  padding: 16px;
+  max-width: 520px;
+  margin: 0 auto;
+  min-height: auto;
+}

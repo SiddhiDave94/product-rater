@@ -1,0 +1,48 @@
+<app-shell>
+  <section class="ui-card">
+    <div class="ui-pad">
+
+      <h2 class="ui-title">Favorites</h2>
+
+      <p class="ui-subtitle favIntro">
+        Your selected items are listed below for quick access and review.
+      </p>
+
+      <!-- Empty state -->
+      <div class="favEmpty" *ngIf="liked.length === 0">
+        <p class="emptyText">
+          You haven’t saved any items yet. Start reviewing products and use
+          <strong>Save</strong> to add them here.
+        </p>
+      </div>
+
+      <!-- List -->
+      <ul class="list" *ngIf="liked.length > 0">
+        <li class="row" *ngFor="let p of liked">
+          <img
+            class="thumb"
+            [src]="p.imageUrl"
+            [alt]="p.name"
+            (error)="onImgError($event)"
+          />
+
+          <div class="meta">
+            <div class="name">{{ p.name }}</div>
+            <div class="price">{{ p.price }}</div>
+          </div>
+
+          <button
+            type="button"
+            class="ui-btn ui-btn--sm"
+            (click)="remove(p.id)"
+            aria-label="Remove from favorites"
+          >
+            <span class="ui-btnIcon" aria-hidden="true">✕</span>
+            <span class="ui-btnText">Remove</span>
+          </button>
+        </li>
+      </ul>
+
+    </div>
+  </section>
+</app-shell>

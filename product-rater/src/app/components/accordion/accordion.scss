@@ -1,0 +1,52 @@
+.acc {
+  border: 1px solid rgba(0,0,0,0.12);
+  border-radius: 14px;
+  overflow: hidden;
+  background: #fff;
+  margin-top: 16px;
+}
+
+.acc__btn {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 14px;
+  background: #fff;
+  border: 0;
+  color: #111;
+  cursor: pointer;
+  font: inherit;
+}
+
+.acc__btn:hover {
+  color: #111;
+}
+
+.acc__btn:focus-visible {
+  outline: 3px solid #1a73e8;
+  outline-offset: 2px;
+}
+
+.acc__title {
+  font-weight: 700;
+}
+
+.acc__panel {
+  padding: 12px 14px;
+  border-top: 1px solid rgba(0,0,0,0.08);
+  color: rgba(0,0,0,0.78);
+}
+
+.panel {
+  width: 100%;
+  max-width: none;
+}
+
+.panelContent {
+  width: 100%;
+  max-width: none;
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--muted);
+} 

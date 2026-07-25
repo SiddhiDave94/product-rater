@@ -1,0 +1,67 @@
+.favIntro {
+  margin-bottom: 16px;
+  line-height: 1.5;
+}
+
+.favEmpty {
+  padding: 12px 0;
+}
+
+.emptyText {
+  font-size: 14px;
+  color: rgba(0,0,0,0.72);
+  line-height: 1.5;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 12px;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: 64px 1fr auto;
+  gap: 12px;
+  align-items: center;
+
+  padding: 12px;
+  border: 1px solid rgba(0,0,0,0.10);
+  border-radius: 16px;
+  background: #fff;
+}
+
+.thumb {
+  width: 64px;
+  height: 64px;
+  border-radius: 14px;
+  object-fit: cover;
+  background: #f4f4f4;
+}
+
+.meta {
+  min-width: 0;
+}
+
+.name {
+  font-weight: 900;
+  font-size: 14px;
+  color: #111;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.price {
+  margin-top: 4px;
+  font-weight: 800;
+  font-size: 13px;
+  color: rgba(0,0,0,0.70);
+}
+
+.ui-btn--sm {
+  height: 40px;
+  padding: 0 12px;
+}

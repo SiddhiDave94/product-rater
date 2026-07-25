@@ -1,0 +1,28 @@
+<header class="header">
+  <button class="brandLink" type="button" (click)="goHome()" aria-label="Go to home">
+    <div class="brand">Modern Essentials</div>
+    <div class="tagline">Smart supplies for work and home.</div>
+  </button>
+
+  <button
+    class="menuBtn"
+    type="button"
+    (click)="toggleMenu()"
+    [attr.aria-expanded]="menuOpen"
+    aria-controls="mainMenu"
+    aria-label="Open menu"
+  >
+    <span class="bar" aria-hidden="true"></span>
+    <span class="bar" aria-hidden="true"></span>
+    <span class="bar" aria-hidden="true"></span>
+  </button>
+</header>
+
+<nav id="mainMenu" class="menu" *ngIf="menuOpen" aria-label="Menu">
+  <a class="menuItem" routerLink="/review" (click)="closeMenu()">Review products</a>
+  <a class="menuItem" routerLink="/favorites" (click)="closeMenu()">Favorites</a>
+</nav>
+
+<main class="shell">
+  <ng-content></ng-content>
+</main>
